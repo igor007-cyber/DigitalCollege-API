@@ -1,2 +1,2 @@
 # DigitalCollege-API
-estudo sobre api
+Estudo sobre api
